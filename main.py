@@ -17,7 +17,8 @@ Why this formula wins a busy stranger's open:
   vague praise ("amazing results", "game-changing solution").
 - Reusability: four obvious bracketed slots, no rewriting needed
   for another recipient, offer or sender; the example follows the
-  formula exactly, slot for slot.
+  formula exactly, slot for slot, so a team can refill it by hand
+  without touching the structure.
 - Craft: short, natural wording; the em dash separates the claim
   from its proof the way a subject line does.
 """
