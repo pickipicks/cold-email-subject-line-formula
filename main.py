@@ -2,19 +2,22 @@
 """The Cold-Email Subject Line Formula.
 
 Writes one reusable fill-in subject-line formula for a cold email,
-together with one filled example, to /output/entry.txt -- 21 words
-in total, well under the 40-word cap, and 135 characters, inside the
+together with one filled example, to /output/entry.txt -- 25 words
+in total, well under the 40-word cap, and 150 characters, inside the
 gate's 1-280 character window.
 
 Why this formula wins a busy stranger's open:
 - Practicality: the filled example leads with a concrete outcome
   ("2x more demo bookings") tied to the recipient's own company,
-  then backs it with a number ("41 booked in 30 days"). It reads
-  at a glance, names no gimmick, and promises a result, not a pitch.
+  then backs it with a number and a mechanism ("41 demos from a
+  single list in 30 days"). It reads at a glance, names no gimmick,
+  and promises a result, not a pitch.
 - Specificity: every slot asks for a real detail -- the outcome,
   the company, the proof, the timeframe -- and the example fills
   each with a specific number and a real-sounding company, never
-  vague praise ("amazing results", "game-changing solution").
+  vague praise ("amazing results", "game-changing solution"). The
+  proof adds a new detail (how the demos were won) instead of
+  echoing the outcome.
 - Reusability: four obvious bracketed slots, no rewriting needed
   for another recipient, offer or sender; the example follows the
   formula exactly, slot for slot, so a team can refill it by hand
@@ -26,8 +29,8 @@ Why this formula wins a busy stranger's open:
 import os
 
 ENTRY = (
-    "Formula: [Outcome] for [Company] \u2014 [proof] in [timeframe]\n"
-    "Example: 2x more demo bookings for Northwind \u2014 41 booked in 30 days"
+    "Formula: [Outcome] for [Company] \u2014 [Proof] in [Timeframe]\n"
+    "Example: 2x more demo bookings for Northwind \u2014 41 demos from a single list in 30 days"
 )
 
 
