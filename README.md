@@ -16,5 +16,5 @@ Four obvious slots, no rewriting needed for another recipient, offer or sender. 
 ## Run
 
 ```sh
-python3 main.py   # writes /output/entry.txt (150 characters, 25 words)
+python3 main.py   # writes /output/entry.txt (143 characters, 25 words)
 ```

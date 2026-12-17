@@ -3,7 +3,7 @@
 
 Writes one reusable fill-in subject-line formula for a cold email,
 together with one filled example, to /output/entry.txt -- 25 words
-in total, well under the 40-word cap, and 150 characters, inside the
+in total, well under the 40-word cap, and 143 characters, inside the
 gate's 1-280 character window.
 
 Why this formula wins a busy stranger's open:
